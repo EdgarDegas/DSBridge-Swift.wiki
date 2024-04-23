@@ -144,7 +144,7 @@ bridge.hasNativeMethod('test')  // true
 也可以指定接口的同/异步：
 ```javascript
 bridge.hasNativeMethod('test', 'syn')  // true
-bridge.hasNativeMethod('test','asyn')  // false
+bridge.hasNativeMethod('test', 'asyn')  // false
 ```
 
 ## `Interface` 声明规则
