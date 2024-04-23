@@ -70,3 +70,7 @@ webView.call("asyncFunctions.adding100", with: [7], thatReturns: Int.self) {
     }
 }
 ```
+
+## Check Whether An API Exists
+
+Call `WebView.hasJavaScriptMethod` to check whether or not there is such an API declared in JavaScript.
