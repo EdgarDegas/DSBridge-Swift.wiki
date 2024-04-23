@@ -134,6 +134,19 @@ bridge.call('asyncFunction', 1, function(v) { console.log(v) });
 // 4
 ```
 
+## 检查接口是否存在
+
+你可以在 JavaScript 代码中查询 Native 是否存在某个接口：
+```javascript
+bridge.hasNativeMethod('test')  // true
+```
+
+也可以指定接口的同/异步：
+```javascript
+bridge.hasNativeMethod('test', 'syn')  // true
+bridge.hasNativeMethod('test','asyn')  // false
+```
+
 ## `Interface` 声明规则
 
 ### 支持的 `Interface` 类型
