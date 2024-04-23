@@ -69,3 +69,7 @@ webView.call("asyncFunctions.adding100", with: [7], thatReturns: Int.self) {
     }
 }
 ```
+
+## 检查接口是否存在
+
+你可以调用 `WebView.hasJavaScriptMethod` 来检查是否存在某个接口。
