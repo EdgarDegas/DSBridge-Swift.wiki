@@ -127,6 +127,21 @@ bridge.call('asyncFunction', 1, function(v) { console.log(v) });
 // 4
 ```
 
+## Check Whether An API Exists
+
+You can check whether there is some API in native:
+
+```javascript
+bridge.hasNativeMethod('test')  // true
+```
+
+Specify if the API is synchronous / asynchronous:
+
+```javascript
+bridge.hasNativeMethod('test', 'syn')  // true
+bridge.hasNativeMethod('test', 'asyn')  // false
+```
+
 ## Declaration Rules
 ### Allowed Interface Types
 You can declare your interface as these types:
